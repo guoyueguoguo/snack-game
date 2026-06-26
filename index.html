@@ -149,9 +149,9 @@ function draw() {
   // snake
   snake.forEach((seg, i) => {
     const t = i / snake.length;
-    const r = Math.round(46 + t * 30);
-    const g = Math.round(209 - t * 60);
-    const b = Math.round(88 - t * 30);
+    const r = Math.round(30 - t * 20);
+    const g = Math.round(130 - t * 60);
+    const b = Math.round(255 - t * 100);
     ctx.fillStyle = `rgb(${r},${g},${b})`;
     ctx.shadowColor = `rgba(46,209,88,0.2)`;
     ctx.shadowBlur = 6;
